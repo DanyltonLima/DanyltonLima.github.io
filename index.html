@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DL Technology · Danylton Lima</title>
+  <meta name="description" content="DL Technology: sites, sistemas e apps por Danylton Lima, Software Engineer front-end e full-stack no Rio de Janeiro." />
+  <style>
+    :root { --bg: #0b1120; --card: #111a2e; --line: #1f2a44; --text: #e5e7eb; --muted: #94a3b8; --accent: #2dd4bf; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 860px; margin: 0 auto; padding: 56px 20px 72px; }
+    header h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.8rem); letter-spacing: -0.02em; }
+    header p { margin: 8px 0 0; color: var(--muted); font-size: 1.1rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .links a { color: var(--bg); background: var(--accent); padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .links a.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+    h2 { margin: 48px 0 16px; font-size: 1.25rem; }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card h3 a { color: var(--text); }
+    .card p { margin: 0 0 10px; color: var(--muted); font-size: 0.95rem; }
+    .tags { color: var(--accent); font-size: 0.85rem; }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>DL Technology</h1>
+      <p>Sites, sistemas e apps por <strong>Danylton Lima</strong>, Software Engineer front-end e full-stack no Rio de Janeiro.</p>
+      <div class="links">
+        <a href="mailto:danyltonlima12@gmail.com">E-mail</a>
+        <a class="ghost" href="https://www.linkedin.com/in/danyltonlima/">LinkedIn</a>
+        <a class="ghost" href="https://github.com/DanyltonLima">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Sobre</h2>
+      <p>Software Engineer na Tiix, com foco em front-end e atuação full-stack. Construo interfaces com React, TypeScript e Next.js e trabalho no backend com PHP e Python, usando MySQL e PostgreSQL. Estudo Análise e Desenvolvimento de Sistemas na UERJ-ZO.</p>
+    </section>
+
+    <section>
+      <h2>Projetos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="https://hidrabella.vercel.app">Hidrabella</a></h3>
+          <p>Loja virtual de cosméticos com catálogo, quiz de rotina, monte seu kit, checkout, painel da equipe, áreas de vendedoras e afiliadas, e app Android.</p>
+          <div class="tags">Next.js · TypeScript · PostgreSQL · React Native</div>
+        </article>
+        <article class="card">
+          <h3><a href="https://nafavela.com">NaFavela</a></h3>
+          <p>Marketplace de imóveis e comércio local nas comunidades do Rio, com 275 comunidades cadastradas e app Android.</p>
+          <div class="tags">Django · Python · PostgreSQL</div>
+        </article>
+        <article class="card">
+          <h3><a href="https://santana-trufas.vercel.app">Santana Trufas</a></h3>
+          <p>Site de link na bio de uma loja de trufas: cardápio, encomendas pelo WhatsApp e painel com vendas, pedidos e relatórios.</p>
+          <div class="tags">Next.js · TypeScript · Tailwind</div>
+        </article>
+        <article class="card">
+          <h3>CellTop Exclusivo</h3>
+          <p>PDV para o computador da loja: o celular vira leitor de código de barras pela câmera, com recibo em PDF, estoque e fechamento de caixa.</p>
+          <div class="tags">Python · FastAPI</div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      DL Technology · Danylton de Lima da Silva · Rio de Janeiro, Brasil · <a href="mailto:danyltonlima12@gmail.com">danyltonlima12@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
